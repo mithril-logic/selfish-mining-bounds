@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these certificates or the errata, please cite this repository and SSZ (arXiv:1507.06183)."
+title: "Certified bounds on optimal selfish-mining revenue in the SSZ model, and two errata"
+version: "1.0"
+date-released: "2026-11-27"
+url: "https://github.com/mithril-logic/selfish-mining-bounds"
+repository-code: "https://github.com/mithril-logic/selfish-mining-bounds"
+license: ["MIT", "CC-BY-4.0"]
+authors:
+  - name: "lordmaster"
+    alias: mithril-logic
+    website: "https://github.com/mithril-logic"
+keywords: ["selfish mining", "Bitcoin", "Markov decision process", "certificate", "errata"]
+references:
+  - type: article
+    title: "Optimal Selfish Mining Strategies in Bitcoin"
+    authors:
+      - family-names: Sapirshtein
+        given-names: Ayelet
+      - family-names: Sompolinsky
+        given-names: Yonatan
+      - family-names: Zohar
+        given-names: Aviv
+    year: 2016
+    identifiers:
+      - type: other
+        value: "arXiv:1507.06183"

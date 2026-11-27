@@ -1,0 +1,6 @@
+alpha 9/20 T 2000 rho 67005787/100000000 mode max: g* = -5.416723361112e-09, using g = -5.308388893890e-09, Z(g) = -8.620e-10, sweeps 11, delta 2.8e-14
+wrote /tmp/regen_T2000.txt.gz
+
+peak RSS of child MB 193
+elapsed s 21
+decompressed sha256 1d816e719eed5ac8cde09f0b5f1d32fde2807e09ae68e3156aab1851252c59f3

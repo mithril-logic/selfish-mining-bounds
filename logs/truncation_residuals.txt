@@ -1,0 +1,2 @@
+T=2000 headline: max residual over truncating states, variant printed: -6.170049e-09 at (1822, 2000)
+T=2000 headline: max residual over truncating states, variant corrected: -6.169611e-09 at (2000, 789)

@@ -1,0 +1,25 @@
+## T=95 bracket (0.6808711846, 0.6808711850)
+variant corrected pairs 72678  max residual g = -621/5497558138880  (~-1.129592420e-10) at (91, 45, 0, 'wait')  CERT_OK
+CERT_OK
+exact min residual g_lo = 637/5497558138880 (~1.158696250e-10) at (21, 22, 'w')
+POLICY_GAIN_POSITIVE
+## T=250 bracket (0.6707736960, 0.6707736964)
+variant corrected pairs 501253  max residual g = -123/1374389534720  (~-8.949427865e-11) at (36, 7, 0, 'wait')  CERT_OK
+CERT_OK
+exact min residual g_lo = 2813/21990232555520 (~1.279204298e-10) at (134, 9, 'w')
+POLICY_GAIN_POSITIVE
+## T=500 bracket (0.6700818498, 0.6700818502)
+variant corrected pairs 2002503  max residual g = -1037/10995116277760  (~-9.431460057e-11) at (335, 213, 0, 'wait')  CERT_OK
+CERT_OK
+exact min residual g_lo = 669/5497558138880 (~1.216903911e-10) at (178, 10, 'w')
+POLICY_GAIN_POSITIVE
+## T=1000 bracket (0.6700579225, 0.6700579229)
+variant corrected pairs 8005003  max residual g = -727/5497558138880  (~-1.322405296e-10) at (377, 65, 0, 'wait')  CERT_OK
+CERT_OK
+exact min residual g_lo = 23/274877906944 (~8.367351256e-11) at (322, 19, 'w')
+POLICY_GAIN_POSITIVE
+## T=1500 bracket (0.6700578611, 0.6700578615)
+variant corrected pairs 18007503  max residual g = -661/5497558138880  (~-1.202351996e-10) at (1020, 0, 0, 'wait')  CERT_OK
+CERT_OK
+exact min residual g_lo = 105/1099511627776 (~9.549694369e-11) at (603, 60, 'w')
+POLICY_GAIN_POSITIVE

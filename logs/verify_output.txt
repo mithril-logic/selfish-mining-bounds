@@ -1,0 +1,53 @@
+== 1. file hashes (SHA256SUMS)
+ok:   sha256 certs/lower_a45_T1500_rho67005786.pol.gz
+ok:   sha256 certs/upper_a45_T1000_rho67006.txt.gz
+ok:   sha256 certs/upper_a45_T250_rho67078.txt.gz
+ok:   sha256 certs/controls/NEG_dual_a45_T95_rho66.txt.gz
+ok:   sha256 certs/controls/NEG_pol_a45_T250_rho67045.pol.gz
+ok:   sha256 certs/controls/NEG_pol_a45_T250_rho67045.txt.gz
+ok:   sha256 certs/controls/NEG_tampered_a45_T250_rho67078.txt.gz
+ok:   sha256 release-assets/lower_a45_T1500_rho67005786.txt.gz
+ok:   sha256 release-assets/upper_a45_T2000_rho67005787.txt.gz
+== 2. headline upper certificate
+cert release-assets/upper_a45_T2000_rho67005787.txt.gz alpha 9/20 rho 67005787/100000000 T 2000 scale 2^40
+variant printed   pairs 32010003  max residual g = -29177/5497558138880  (~-5.307265383e-09) at (1648, 1661, 0, 'wait')  CERT_OK
+variant corrected pairs 32010003  max residual g = -29177/5497558138880  (~-5.307265383e-09) at (1648, 1661, 0, 'wait')  CERT_OK
+CERT_OK
+ok:   T=2000 certificate CERT_OK (printed and corrected)
+ok:   header: alpha 9/20, rho 67005787/10^8, T 2000
+ok:   exact g = -29177/5497558138880 < 0 over 32010003 pairs; rho 0.67005787 < 0.70109
+== 3. supporting upper certificates
+cert certs/upper_a45_T1000_rho67006.txt.gz alpha 9/20 rho 33503/50000 T 1000 scale 2^40
+variant printed   pairs 8005003  max residual g = -13546173/10995116277760  (~-1.232017257e-06) at (309, 2, 0, 'wait')  CERT_OK
+variant corrected pairs 8005003  max residual g = -13546173/10995116277760  (~-1.232017257e-06) at (309, 2, 0, 'wait')  CERT_OK
+CERT_OK
+ok:   certs/upper_a45_T1000_rho67006.txt.gz CERT_OK
+cert certs/upper_a45_T250_rho67078.txt.gz alpha 9/20 rho 33539/50000 T 250 scale 2^40
+variant printed   pairs 501253  max residual g = -82708181/21990232555520  (~-3.761132621e-06) at (56, 27, 0, 'wait')  CERT_OK
+variant corrected pairs 501253  max residual g = -82708181/21990232555520  (~-3.761132621e-06) at (56, 27, 0, 'wait')  CERT_OK
+CERT_OK
+ok:   certs/upper_a45_T250_rho67078.txt.gz CERT_OK
+== 4. lower policy certificate
+policy cert release-assets/lower_a45_T1500_rho67005786.txt.gz variant under alpha 9/20 rho 33502893/50000000 T 1500 states 6759003
+exact min residual g_lo = 837/1374389534720 (~6.089976523e-10) at (1165, 12, 'w')
+POLICY_GAIN_POSITIVE
+ok:   REV(policy) > 67005786/10^8 (exact), so 0.67005786 < max REV < 0.67005787
+== 5. negative controls (each must be rejected)
+cert certs/controls/NEG_dual_a45_T95_rho66.txt.gz alpha 9/20 rho 33/50 T 95 scale 2^40
+variant printed   pairs 72678  max residual g = 74968222589/5497558138880  (~1.363664025e-02) at (5, 1, 0, 'wait')  CERT_FAIL
+variant corrected pairs 72678  max residual g = 74968222589/5497558138880  (~1.363664025e-02) at (5, 1, 0, 'wait')  CERT_FAIL
+CERT_FAIL
+ok:   certs/controls/NEG_dual_a45_T95_rho66.txt.gz rejected
+cert certs/controls/NEG_tampered_a45_T250_rho67078.txt.gz alpha 9/20 rho 33539/50000 T 250 scale 2^40
+variant printed   pairs 501253  max residual g = 21392128277/21990232555520  (~9.728013664e-04) at (10, 10, 0, 'wait')  CERT_FAIL
+variant corrected pairs 501253  max residual g = 21392128277/21990232555520  (~9.728013664e-04) at (10, 10, 0, 'wait')  CERT_FAIL
+CERT_FAIL
+ok:   certs/controls/NEG_tampered_a45_T250_rho67078.txt.gz rejected
+policy cert certs/controls/NEG_pol_a45_T250_rho67045.txt.gz variant corrected alpha 9/20 rho 13409/20000 T 250 states 189003
+exact min residual g_lo = 4247038573/21990232555520 (~1.931329540e-04) at (193, 73, 'w')
+POLICY_GAIN_POSITIVE
+ok:   rho 0.67045 at T=250 cannot be certified in the corrected N
+== 6. erratum E2 exact identity
+ok:   E[U; return] = q^d alpha d/(1-2 alpha), d = 1..60, alpha = 9/20
+ok:   E[U; return] = q^d alpha d/(1-2 alpha), d = 1..60, alpha = 19/40
+PASS

@@ -1,0 +1,5 @@
+release-assets/*
+!release-assets/.gitkeep
+__pycache__/
+*.pyc
+regen/

@@ -1,0 +1,5 @@
+## T=2000 bracket (0.6700578609, 0.6700578612)
+variant corrected pairs 32010003  max residual g = -89/1099511627776  (~-8.094502846e-11) at (1636, 1649, 0, 'wait')  CERT_OK
+CERT_OK
+exact min residual g_lo = 441/5497558138880 (~8.021743270e-11) at (623, 14, 'w')
+POLICY_GAIN_POSITIVE

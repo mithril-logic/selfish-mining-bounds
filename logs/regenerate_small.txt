@@ -1,0 +1,10 @@
+alpha 9/20 T 250 rho 33539/50000 mode max: g* = -3.837891293598e-06, using g = -3.761133467726e-06, Z(g) = -6.083e-07, sweeps 15, delta 9.9e-14
+wrote regen/upper_a45_T250_rho67078.txt.gz
+alpha 9/20 T 1000 rho 33503/50000 mode max: g* = -1.257161479847e-06, using g = -1.232018250250e-06, Z(g) = -2.001e-07, sweeps 15, delta 8.5e-14
+wrote regen/upper_a45_T1000_rho67006.txt.gz
+alpha 9/20 T 95 rho 33/50 mode max: g* = 1.336925514543e-02, using g = 1.363664024834e-02, Z(g) = -2.059e-03, sweeps 19, delta 7.8e-14
+wrote regen/NEG_dual_a45_T95_rho66.txt.gz
+alpha 9/20 T 250 rho 13409/20000 mode corrected: g* = 1.970744438139e-04, using g = 1.931329549376e-04, Z(g) = 3.124e-05, sweeps 18, delta 7.1e-14
+wrote regen/NEG_pol_a45_T250_rho67045.txt.gz
+wrote policy regen/NEG_pol_a45_T250_rho67045.pol.gz
+ALL_BUILT

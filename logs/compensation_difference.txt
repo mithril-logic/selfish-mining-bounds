@@ -1,0 +1,18 @@
+K = 24.75
+T = 10
+  (a,h)=(0,10) h=T>a: corr-print = -8.981752e-01 ; factor K+h-(1-a)d/(1-2a) = -20.2500 ; formula match: True
+  (a,h)=(9,10) h=T>a: corr-print = 7.896115e+00 ; factor K+h-(1-a)d/(1-2a) = 29.2500 ; formula match: True
+  (a,h)=(5,10) h=T>a: corr-print = 8.770511e-01 ; factor K+h-(1-a)d/(1-2a) = 7.2500 ; formula match: True
+  (a,h)=(10,0) a=T>=h: corr-print = 8.166068e+00 ; (1-rho)K = 8.166068e+00 ; match: True
+  (a,h)=(10,5) a=T>=h: corr-print = 8.166068e+00 ; (1-rho)K = 8.166068e+00 ; match: True
+  (a,h)=(10,10) a=T>=h: corr-print = 8.166068e+00 ; (1-rho)K = 8.166068e+00 ; match: True
+T = 2000
+  (a,h)=(0,2000) h=T>a: corr-print = -1.482972e-171 ; factor K+h-(1-a)d/(1-2a) = -8975.2500 ; formula match: True
+  (a,h)=(1999,2000) h=T>a: corr-print = 5.451019e+02 ; factor K+h-(1-a)d/(1-2a) = 2019.2500 ; formula match: True
+  (a,h)=(1000,2000) h=T>a: corr-print = -8.114245e-85 ; factor K+h-(1-a)d/(1-2a) = -3475.2500 ; formula match: True
+  (a,h)=(2000,0) a=T>=h: corr-print = 8.166068e+00 ; (1-rho)K = 8.166068e+00 ; match: True
+  (a,h)=(2000,1000) a=T>=h: corr-print = 8.166068e+00 ; (1-rho)K = 8.166068e+00 ; match: True
+  (a,h)=(2000,2000) a=T>=h: corr-print = 8.166068e+00 ; (1-rho)K = 8.166068e+00 ; match: True
+T=250: states h=T>a with correction negative: 201, nonnegative: 49 (first nonnegative a=201)
+T=2000: states h=T>a with correction negative: 1632, nonnegative: 368 (first nonnegative a=1632)
+K+h-(1-al)d/(1-2al) at alpha=.45, T=10: {0: -20.25, 9: 29.25}

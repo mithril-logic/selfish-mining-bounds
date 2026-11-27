@@ -1,0 +1,1 @@
+alpha=0.45 T=1500 mode=corrected root in [0.6700578613, 0.6700578613]  (83s)

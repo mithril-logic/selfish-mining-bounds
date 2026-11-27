@@ -1,0 +1,4 @@
+alpha=0.45 T=95 mode=under root in [0.6689132044, 0.6689132050]  (15s)
+alpha=0.45 T=95 mode=printed root in [0.6757663647, 0.6757663652]  (2s)
+alpha=0.45 T=95 mode=corrected root in [0.6808711845, 0.6808711851]  (2s)
+alpha=0.425 T=95 mode=under root in [0.5680878766, 0.5680878773]  (11s)
