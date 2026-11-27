@@ -2,6 +2,11 @@
 
 **Author:** lordmaster (mithril-logic)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24577285.svg)](https://doi.org/10.5281/zenodo.24577285)
+
+Version DOI: [10.5281/zenodo.24577285](https://doi.org/10.5281/zenodo.24577285) (this archival release, v1.0.1).
+Concept DOI: [10.5281/zenodo.24577284](https://doi.org/10.5281/zenodo.24577284) (always resolves to the latest version).
+
 ## Result
 
 In the Bitcoin selfish-mining model of Sapirshtein, Sompolinsky and Zohar (SSZ), "Optimal Selfish Mining
@@ -156,7 +161,8 @@ All checks listed here were done by AI sessions. No human referee has checked th
   title        = {Certified bounds on optimal selfish-mining revenue in the {SSZ} model, and two errata},
   year         = {2026},
   howpublished = {\url{https://github.com/mithril-logic/selfish-mining-bounds}},
-  note         = {GitHub: mithril-logic. Release v1.0}
+  note         = {GitHub: mithril-logic. Release v1.0.1},
+  doi          = {10.5281/zenodo.24577285}
 }
 @misc{ssz2016,
   author    = {Ayelet Sapirshtein and Yonatan Sompolinsky and Aviv Zohar},
