@@ -1,0 +1,17 @@
+{
+  "title": "Certified bounds on optimal selfish-mining revenue in the SSZ model, and two errata",
+  "description": "Exact-rational certificates for the Bitcoin selfish-mining model of Sapirshtein, Sompolinsky and Zohar (arXiv:1507.06183v2) at gamma = 0 and alpha = 9/20, showing 0.67005786 < sup REV < 0.67005787, together with two errata in the derivation of SSZ's truncation compensation, exact checkers, and a short accompanying note. Code is MIT licensed; text, certificates and data are CC BY 4.0.",
+  "creators": [
+    {"name": "lordmaster (mithril-logic)"}
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "selfish mining",
+    "Bitcoin",
+    "Markov decision process",
+    "certificate",
+    "errata"
+  ]
+}
